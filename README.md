@@ -4,6 +4,7 @@
 | | |
 |---|---|
 | Registration number | **FA24-BED-020** |
+| Name  | **Danial Zulfiqar** |
 | Language | **Python** (Jupyter notebook) |
 | Focus district | **Mardan** (dist_code 120). N = 20, so k = ((20 − 1) mod 126) + 1 = 20, the 20th row of `pslm2019_district_codes.csv` |
 | Data | Read directly from `https://raw.githubusercontent.com/rafi-amiruddin/DVTE/main/data/` (no local copies) |
