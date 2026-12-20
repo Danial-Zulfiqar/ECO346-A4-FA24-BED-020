@@ -10,7 +10,7 @@
 
 **How I defined things.** A household is food insecure if `fies_raw >= 4`. Households with a missing `fies_raw` (617 of 19,556) are left out of every share. All shares use the survey weight `hhweight`. All maps use the projection **WGS 84 / UTM zone 42N (EPSG:32642)**.
 
-**How to re-run.** Open [`code/analysis.ipynb`](code/analysis.ipynb) and choose *Run All* (needs internet; the first cell installs missing packages). It prints every number below and saves the SVG figures in `figures/`. Dependencies are in `requirements.txt`.
+**How to re-run.** Open [`code/analysis.ipynb`](code/analysis.ipynb) and choose *Run All* (needs internet; the first cell installs missing packages). It prints every number below and saves the SVG figures in `figures/` (click any figure below to open its SVG file). Dependencies are in `requirements.txt`.
 
 ---
 
@@ -29,7 +29,9 @@ The same 7 districts have fewer than 50 households whether I count all rows or o
 
 ## Question 2 – Two classifications, two stories
 
-![Figure 2: quantile vs Fisher-Jenks maps of food-insecure household shares by district](figures/fig2_quantile_vs_jenks.svg)
+<p align="center">
+  <a href="figures/fig2_quantile_vs_jenks.svg"><img src="figures/fig2_quantile_vs_jenks.svg" alt="Figure 2: quantile vs Fisher-Jenks maps of food-insecure household shares by district, Pakistan, PSLM 2019-20" width="100%"></a>
+</p>
 
 *Figure 2. Same five-color palette on both maps. Gray = "not surveyed". Black dot = fewer than 50 households. Source: PSLM 2019–20. Projection: WGS 84 / UTM zone 42N.*
 
@@ -60,7 +62,9 @@ Quantile breaks put the same number of districts in every class, so the darkest 
 | Sindh | **13.8%** |
 | Balochistan | **20.9%** |
 
-![Figure 3: district map beside province map on one common color scale](figures/fig3_province_vs_district.svg)
+<p align="center">
+  <a href="figures/fig3_province_vs_district.svg"><img src="figures/fig3_province_vs_district.svg" alt="Figure 3: district map beside province map on one common color scale" width="100%"></a>
+</p>
 
 *Figure 3. District map (left) beside province map (right), one common color scale. Gray = not surveyed. Source: PSLM 2019–20. Projection: WGS 84 / UTM zone 42N.*
 
@@ -89,7 +93,9 @@ Mostly yes. Mardan has 176 households from 50 survey clusters, above the 50-hous
 
 **Original: my quantile map**
 
-![Original quantile map of food-insecure household shares by district](figures/fig2a_quantile_map.svg)
+<p align="center">
+  <a href="figures/fig2a_quantile_map.svg"><img src="figures/fig2a_quantile_map.svg" alt="Original quantile map of food-insecure household shares by district" width="60%"></a>
+</p>
 
 *Figure 5a. My original quantile map from Question 2.*
 
@@ -100,7 +106,9 @@ Mostly yes. Mardan has 176 households from 50 survey clusters, above the 50-hous
 
 **Redesign: all 126 districts ranked, with approximate 95% intervals** (orange = fewer than 50 households; Mardan in bold blue)
 
-![Redesign: 126 districts ranked with approximate 95% intervals](figures/fig5_redesign_ranked_intervals.svg)
+<p align="center">
+  <a href="figures/fig5_redesign_ranked_intervals.svg"><img src="figures/fig5_redesign_ranked_intervals.svg" alt="Redesign: 126 districts ranked with approximate 95% intervals" width="60%"></a>
+</p>
 
 *Figure 5b. Redesign: ranked districts with approximate 95% intervals.*
 
@@ -125,3 +133,4 @@ ECO346-A4-FA24-BED-020/
     ├── fig3_province_vs_district.svg
     └── fig5_redesign_ranked_intervals.svg
 ```
+
