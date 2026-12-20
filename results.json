@@ -1,0 +1,42 @@
+{
+  "N": 20,
+  "k": 20,
+  "focus_code": 120,
+  "focus_name": "mardan",
+  "map_units": 133,
+  "map_units_with_value": 126,
+  "districts_lt50_file": 7,
+  "quantile_bins": [
+    6.37,
+    9.72,
+    14.33,
+    21.06,
+    58.78
+  ],
+  "jenks_bins": [
+    7.49,
+    14.8,
+    23.03,
+    31.97,
+    58.78
+  ],
+  "min_share": 0.66,
+  "province_shares": {
+    "Khyber Pakhtunkhwa": 9.0,
+    "Punjab (incl. Islamabad)": 12.7,
+    "Sindh": 13.8,
+    "Balochistan": 20.9
+  },
+  "focus": {
+    "share": 10.4,
+    "n_hh_file": 176,
+    "n_hh_used": 172,
+    "class_quantile": 3,
+    "class_jenks": 2,
+    "ci95": [
+      5.7,
+      15.2
+    ],
+    "n_psu": 50
+  }
+}

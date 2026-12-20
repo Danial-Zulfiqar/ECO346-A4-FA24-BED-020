@@ -1,0 +1,9 @@
+pandas
+numpy
+geopandas
+pyogrio
+shapely
+mapclassify
+matplotlib
+notebook
+ipykernel
